@@ -391,11 +391,11 @@ export const componentsData: Record<string, ComponentItem[]> = {
   counter: [
     {
       title: "Unique Profile Visits Counter",
-      description: "Animated dark theme profile visits counter with GitHub octocat and custom message",
+      description: "Animated profile visits counter with GitHub Octocat, wave graph, and purple gradient theme",
       imageUrl:
-        "https://github-widgetbox.vercel.app/api/profile?username={username}&data=visits&theme=nautilus",
+        "https://github-profile-views-counter-two.vercel.app/api/github?username={username}",
       codeSnippet:
-        "![Profile Visits](https://github-widgetbox.vercel.app/api/profile?username={username}&data=visits&theme=nautilus)",
+        "![Profile Visits](https://github-profile-views-counter-two.vercel.app/api/github?username={username})",
     },
     {
       title: "Profile Views",
